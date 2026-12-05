@@ -1,0 +1,8 @@
+name: WindCannon
+version: 1.0
+main: me.windcannon.WindCannon
+api-version: '1.21'
+commands:
+  windcannon:
+    description: Выдать Ветряную пушку
+    usage: /windcannon
